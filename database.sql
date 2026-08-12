@@ -1,0 +1,10 @@
+CREATE DATABASE SafevaultDB;
+CREATE DATABASE SafevaultDB_Test;
+
+CREATE TABLE Users (
+    UserID INT PRIMARY KEY AUTO_INCREMENT,
+    Username VARCHAR(100) NOT NULL unique,
+    Email VARCHAR(100) NOT NULL unique,
+    PasswordHash VARCHAR(255) NOT NULL,
+    Role VARCHAR(20) NOT NULL DEFAULT 'user'
+);
