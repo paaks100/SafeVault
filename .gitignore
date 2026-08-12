@@ -1,0 +1,14 @@
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+**/bin
+**/obj
+
+**/wwwroot
+**/Views
+
+# Ignore all development appsettings across solution
+appsettings.Development.json
+
+*.DotSettings.user
